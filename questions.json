@@ -1,0 +1,307 @@
+{
+  "heading": "G9_Circle circumference and perimeter of a sector",
+  "topics": [
+    {
+      "heading": "Circle circumference and perimeter of a sector",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "The diameter is a straight line passing from side to side through the centre of a circle. If the diameter of a circle is exactly 17.4 cm, what is its radius?"
+    ],
+    "options": [
+      "8.7 cm",
+      "34.8 cm",
+      "17.4 cm",
+      "8.2 cm"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A circular central plaza has a measured radius of 32 metres. What is the exact diameter of this plaza?",
+      "<br>The diameter is ______ metres."
+    ],
+    "input": [""],
+    "answer": ["64"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Often in mathematics, we leave the symbol π in our answer to keep it perfectly exact rather than using decimals. Simplify the following expression to give an exact answer: 2 × 8 × π."
+    ],
+    "options": [
+      "16 + π",
+      "10π",
+      "50.24",
+      "16π"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A sector is a fraction of a full circle. Determine what fraction of a full circle is represented by a sector with an internal angle of 40°. Write the fraction in its simplest form."
+    ],
+    "options": [
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "8"
+        }
+      },
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "9"
+        }
+      },
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "4"
+        }
+      },
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "4",
+          "denominator": "9"
+        }
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Write down the simplest fraction of a circle represented by a sector with an angle of 225°.",
+      "<br>The fraction is ",{
+        "fraction": {
+          "whole": "",
+          "numerator": "______",
+          "denominator": "______"
+        }
+      },"."
+    ],
+    "input": ["", ""],
+    "answer": ["5", "8"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Simplify the following perimeter expression to give a perfectly exact answer. Do not evaluate it with a calculator.",
+      "<br>Expression: 2 × 7 + (180 ÷ 360) × 2 × π × 7"
+    ],
+    "options": [
+      "14 + 14π",
+      "28 + 7π",
+      "14 + 7π",
+      "21π"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Find the circumference of a full circle that has a radius of 6 cm. Use the decimal 3.14 as an approximation for π."
+    ],
+    "options": [
+      "37.68 cm",
+      "18.84 cm",
+      "113.04 cm",
+      "75.36 cm"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Find the circumference of a circular decorative rug that has a diameter of 2.8 metres. Use the fraction ", {
+        "fraction": {
+          "whole": "",
+          "numerator": "22",
+          "denominator": "7"
+        }
+      }, "as an approximation for π.",
+      "<br>The circumference is ______ metres."
+    ],
+    "input": [""],
+    "answer": ["8.8"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Reversing the formula: The exact length of the circumference of a circular crop-circle is 628 metres. Using 3.14 as an approximation for π, calculate the exact radius of the crop-circle."
+    ],
+    "options": [
+      "200 m",
+      "50 m",
+      "100 m",
+      "150 m"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Calculate the perimeter of the semicircle (half-circle) shown below. Remember, the perimeter includes the curved arc AND the straight bottom edge. Use 3.14 for π."
+    ],
+    "options": [
+      "31.4 cm",
+      "51.4 cm",
+      "62.8 cm",
+      "82.8 cm"
+    ],
+    "answer": 1,
+    "image": "./asseSts/images/question/9.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Find the exact perimeter of the quadrant (quarter-circle) shown below. Leave your answer in terms of π."
+    ],
+    "options": [
+      "24 + 6π m",
+      "12 + 6π m",
+      "24 + 12π m",
+      "6π m"
+    ],
+    "answer": 0,
+    "image": "./asseSts/images/question/10.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Calculate the perimeter of the 45° sector below. Use 3.14 for π and round your final answer to one decimal place.<br> <img width = '35%' src = './assests/images/question/11.png' >",
+      "<br>The perimeter is ______ mm."
+    ],
+    "input": [""],
+    "answer": ["22.3"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A doorway is shaped like a rectangle with a semicircle placed exactly on top. Find the total OUTSIDE perimeter of this doorway. Use 3.14 for π.",
+      "<br>(Hint: Do not include the dotted/internal line connecting the rectangle and semicircle)."
+    ],
+    "options": [
+      "75.7 m",
+      "60.0 m",
+      "91.4 m",
+      "85.7 m"
+    ],
+    "answer": 0,
+    "image": "./asseSts/images/question/12.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A bicycle wheel has a diameter of 56 cm. If a cyclist rides the bicycle in a perfectly straight line, making exactly 300 full rotations of the wheel, what is the total distance travelled? Use ",{
+        "fraction": {
+          "whole": "",
+          "numerator": "22",
+          "denominator": "7"
+        }
+      }, "for π."
+    ],
+    "options": [
+      "26400 cm",
+      "52800 cm",
+      "17600 cm",
+      "105600 cm"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Examine the diagrams of the two circles below. The centre of each circle is marked with an 'O'. Identify the mathematical names for the specific line segments shown in Circle X and Circle Y."
+    ],
+    "options": [
+      "Circle X shows a diameter; Circle Y shows a tangent.",
+      "Circle X shows a chord; Circle Y shows a diameter.",
+      "Circle X shows a diameter; Circle Y shows a radius.",
+      "Circle X shows a radius; Circle Y shows a chord."
+    ],
+    "answer": 2,
+    "image": "./asseSts/images/question/13.png"
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A sector of a circle has an internal angle of 36° and a radius of 20 cm. Calculate the length of the curved arc ONLY (do not find the full perimeter). Use 3.14 as an approximation for π.<br> <img width = '35%' src = './assests/images/question/14.png' >",
+      "<br>The length of the arc is ______ cm."
+    ],
+    "input": [""],
+    "answer": ["12.56"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Find the exact perimeter of the major sector (the \"Pac-Man\" shape) shown below. The missing slice is a 60° sector. Leave your answer in terms of exact π."
+    ],
+    "options": [
+      "12 + 10π m",
+      "12 + 2π m",
+      "6 + 10π m",
+      "10π m"
+    ],
+    "answer": 0,
+    "image": "./asseSts/images/question/15.png"
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A rectangular swimming pool has a semicircular wading area placed on exactly one of its sides, as shown below. Find the total OUTSIDE perimeter of this pool. Leave your answer in terms of exact π.",
+      "<br>(Hint: The dashed inner line where the shapes join is not part of the perimeter)."
+    ],
+    "options": [
+      "88 + 14π m",
+      "116 + 14π m",
+      "88 + 28π m",
+      "58 + 14π m"
+    ],
+    "answer": 0,
+    "image": "./asseSts/images/question/16.png"
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "We know that the mathematical rule for the circumference of a full circle using its diameter is<br> C = π × d.<br> By using algebraic rearranging, find the correct rule for finding the diameter (d) in terms of the circumference (C)."
+    ],
+    "options": [
+      "d = C × π",
+      "d = C ÷ π",
+      "d = π ÷ C",
+      "d = C + π"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A large park carousel spins continuously. A sign reads: \"A full ride of 25 rotations will cover a total distance of 1.1 kilometres!\" Using this information, calculate the diameter of the carousel to the nearest whole metre. Use the fraction ",{
+        "fraction": {
+          "whole": "",
+          "numerator": "22",
+          "denominator": "7"
+        }
+      }, "as an approximation for π.",
+      "<br>The diameter of the carousel is ______ metres."
+    ],
+    "input": [""],
+    "answer": ["14"]
+  }
+
+]
+
+
+    }
+  ]
+}
